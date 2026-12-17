@@ -1,0 +1,110 @@
+/* PilahYuk - section Beranda: hero, kategori, waktu terurai, langkah */
+
+.hero {
+      display: grid;
+      gap: 28px;
+      align-items: center;
+      padding-top: 32px;
+    }
+
+    @media (min-width:760px) {
+      .hero {
+        grid-template-columns: 1.25fr 1fr;
+      }
+    }
+
+    .hv {
+      display: flex;
+      align-items: flex-end;
+      gap: 8px;
+      height: 270px;
+    }
+
+    .hv div {
+      flex: 1;
+      height: 78%;
+      background: var(--c);
+      color: var(--ct, #fff);
+      border-radius: 16px 16px 4px 4px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+      padding-bottom: 12px;
+      line-height: 1.2;
+    }
+
+    .hv img {
+      width: 64px;
+      height: 64px;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 12px;
+      padding: 4px;
+    }
+
+    .hv small {
+      font-size: .75rem;
+      font-weight: 700;
+    }
+
+    .pan {
+      background: var(--c);
+      color: var(--ct, #fff);
+      border-radius: 6px 6px 22px 22px;
+      padding: 18px;
+    }
+
+    .pan .thumb {
+      margin-bottom: 10px;
+    }
+
+    .pan b {
+      display: block;
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 2px solid currentColor;
+    }
+
+    .ib {
+      margin: 12px 0;
+    }
+
+    .ib small {
+      color: var(--mu);
+    }
+
+    .bar {
+      background: var(--sf);
+      border-radius: 99px;
+      height: 16px;
+      overflow: hidden;
+      margin-top: 4px;
+    }
+
+    .bar i {
+      display: block;
+      height: 100%;
+      background: #1f8048;
+      border-radius: 99px;
+    }
+
+    .steps {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 12px;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    }
+
+    .steps li {
+      border-top: 3px solid var(--bdf);
+      padding-top: 8px;
+    }
+
+    .steps b {
+      font: 800 2rem/1 "Baloo 2",system-ui,sans-serif;
+      display: block;
+    }
