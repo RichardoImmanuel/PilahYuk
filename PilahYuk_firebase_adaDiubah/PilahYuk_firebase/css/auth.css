@@ -1,0 +1,55 @@
+/* PilahYuk - halaman Masuk dan Daftar */
+
+/* Login & catatan (Firebase) */
+    body:not(.auth) nav,
+    body:not(.auth) .st {
+      display: none;
+    }
+
+    .auth-card {
+      max-width: 420px;
+      margin: 24px auto 0;
+    }
+
+    .form {
+      display: grid;
+      gap: 10px;
+    }
+
+    .form label {
+      font-weight: 700;
+      font-size: .9rem;
+    }
+
+    .form input,
+    .form select,
+    .form textarea {
+      width: 100%;
+      font: inherit;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 2px solid var(--bdf);
+      background: var(--card);
+      color: var(--tx);
+    }
+
+    .form input:focus-visible,
+    .form select:focus-visible,
+    .form textarea:focus-visible {
+      outline: 3px solid #2f6fed;
+      outline-offset: 2px;
+    }
+
+    .msg {
+      min-height: 1.4em;
+      margin: 0;
+      font-size: .92rem;
+    }
+
+    .msg.err {
+      color: var(--err);
+    }
+
+    .msg.ok {
+      color: var(--ok);
+    }
